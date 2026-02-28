@@ -1,4 +1,2 @@
-#input and output practice using fstream
-a=input("Enter a number:")
-print(f"The number you entered is: {a}")
-
+#Python basics done till Functions...
+#Now have to start with data structures and OOP concepts...
